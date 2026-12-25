@@ -11,6 +11,6 @@
 #. Dichiarare la versione remota di Odoo
 #. Scegliere il prefisso per questa dorsale
 #. Dichiarare la lingua usata da utente remoto
-#. Fare click su bottone [Verificare Connessione]
+#. Fare click su bottone [`Verificare Connessione`]
 
 Se Odoo riesce a connettersi con controparte, lo stato della dorsale diventa "Pronto".

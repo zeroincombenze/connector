@@ -11,6 +11,6 @@
 #. Declare remote Odoo version
 #. Choose prefix for this backend
 #. Declare remote user language
-#. Click on button [Check Connection]
+#. Click on button [`Check Connection`]
 
 If Odoo can connect with remote counterparty, backend state is set to "Ready".

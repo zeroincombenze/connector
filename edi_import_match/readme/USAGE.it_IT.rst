@@ -2,7 +2,7 @@ Per utilizzare questo modulo:
 
 #. Esegui le istruzioni della sezione **Configurazione** sopra
 #. Apri il menù lista dei dati da importare
-#. Premi [Importare] e segui le istruzione come di consueto
+#. Premi [`Importare`] e segui le istruzione come di consueto
 
 Come compilare le colonne
 -------------------------
